@@ -9,7 +9,7 @@ services:
       POSTGRES_PASSWORD: REMOVED_PASSWORD
       POSTGRES_DB: kuran_db
     ports:
-      - "5432:5432"
+      - "5455:5432"
     volumes:
       - kuran_pgdata:/var/lib/postgresql/data
 
