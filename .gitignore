@@ -43,3 +43,10 @@ yarn-error.*
 # Local git backups
 *.git-backup/
 ekran görüntüleri/
+
+# Database dumps never belong in the repository (migrations are the exception)
+*.sql
+!**/prisma/migrations/**/*.sql
+*.sql.gz
+*.dump
+*.bak
